@@ -1,6 +1,6 @@
 ESP32 IoT Sensor Board Design using KiCad
 
-Project Overview
+Project Overview:
   Designed a two-layer PCB for an ESP32-WROOM-32-based IoT sensor board using KiCad 10.0.
 
 Tools Used
