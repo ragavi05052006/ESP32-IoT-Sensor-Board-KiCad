@@ -29,3 +29,14 @@ Project Status
 
 Author
   Ragavi – Final Year ECE Student
+
+  ## Project Screenshots
+
+### 1. PCB Schematic
+![Schematic](Screenshot(14).png)
+
+### 2. 2D PCB Layout
+![2D PCB](Screenshot(15).png)
+
+### 3. 3D PCB View
+![3D PCB](Screenshot(16).png)
