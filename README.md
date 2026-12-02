@@ -33,10 +33,10 @@ Author
   ## Project Screenshots
 
 ### 1. PCB Schematic
-![Schematic](Screenshot(14).png)
+![Schematic](Screenshot(14))
 
 ### 2. 2D PCB Layout
-![2D PCB](Screenshot(15).png)
+![2D PCB](Screenshot(15))
 
 ### 3. 3D PCB View
-![3D PCB](Screenshot(16).png)
+![3D PCB](Screenshot(16))
