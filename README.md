@@ -1,15 +1,28 @@
-ESP32 IoT Sensor Board Design using KiCad
+### ESP32 IoT Sensor Board Design using KiCad
 
-Project Overview:
+## Project Overview:
   Designed a two-layer PCB for an ESP32-WROOM-32-based IoT sensor board using KiCad 10.0.
 
-Tools Used
+## Tools Used
   KiCad 10.0
   PCB Editor
   Schematic Editor
   Gerber Viewer
 
-Design Process
+## Components Used
+  ESP32-WROOM-32
+  DHT22 Sensor Interface Connector
+  10K Pull-up Resistor
+  Supporting electronic components
+
+## PCB Specifications
+  PCB Layers: 2 (Front Copper and Back Copper)
+  Design Software: KiCad 10.0
+  Routing: F.Cu and B.Cu
+  Verification: Design Rule Check (DRC)
+  Manufacturing Files: Gerber and Excellon Drill Files
+
+## Design Process
   Circuit schematic design
   Component placement and footprint assignment
   Two-layer PCB routing (F.Cu and B.Cu)
@@ -18,16 +31,16 @@ Design Process
   Excellon drill file generation
   Gerber layer verification
 
-Design Verification
+## Design Verification
   DRC Result: 0 Errors, 0 Warnings
   Gerber files successfully generated
   Drill files successfully generated
   PCB layers verified using Gerber Viewer
 
-Project Status
+## Project Status
   PCB design and file export completed. Physical fabrication and hardware testing are not yet performed.
 
-Author
+## Author
   Ragavi – Final Year ECE Student
 
  ## Project Screenshots
